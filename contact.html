@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>OcArine</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .contact_o{
+            margin-top: 100px;
+            position:absoulte;
+            top:50%;
+            left:50%;
+            max-width:350px;
+            width:100%;
+            background:#fff;
+            padding:25px;
+            border-radius:5px;
+            margin-top: 100px;
+        }
+        .contact_o h2{
+            text-align: center; 
+            margin-bottom: 20px; 
+            text-transform: uppercase; 
+            letter-spacing: 3px; 
+            color:#CBA328; 
+        }
+        .contact_o .input_field{
+            margin-bottom:10px;
+        }
+        .contact_o .input_field input[type="text"], .contact textarea{
+            border:1px solid #e0e0e0;
+            width:100%;
+            padding:10px;
+        }
+        .contact_o textarea{
+            resize:none;
+            height:80px;
+        }
+        .contact_o .btn input[type="submit"] { 
+            border: 0px; 
+            margin-top: 15px; 
+            padding: 10px; 
+            text-align: center; 
+            width: 100%; 
+            background: #569a4d; 
+            color: #fcfbf7; 
+            text-transform: uppercase; 
+            letter-spacing: 5px; 
+            font-weight: bold; 
+            border-radius: 25px; 
+            cursor: pointer; 
+        } 
+        #error_message { 
+            margin-bottom: 20px; 
+            background: #fe8b8e; 
+            padding: 0px; 
+            text-align: center; 
+            font-size: 14px; 
+            transition: all 0.5s ease; 
+        }
+
+        .header {
+            width: 100%;
+            height: 100vh;
+            background: url(img4.jpg);
+            background-position: center;
+            background-size:cover;
+            background-repeat: no-repeat;
+            animation: change 15s infinite ease-in-out;
+        }
+        @keyframes change{
+            0%
+            {
+                background-image: url(img4.jpg);
+            }
+            20%
+            {
+                background-image: url(img3.png);
+            }
+            40%
+            {
+                background-image: url(img2.jpg);
+            }
+            60%
+            {
+                background-image: url(Hotel.jpg);
+            }
+        }
+        .preload-images{
+            position: absolute;
+            width: 0;
+            height: 0;
+            left: -9999px;
+            top: -9999px;
+            overflow: hidden;
+        }
+        .preload-images img{
+            width: 1px;
+            height: 1px;
+        }
+        .navbar{
+            width:100%;
+            height: 80px;
+            margin:auto;
+            position:fixed;
+            background-color: #5c53467a;
+            z-index:2;
+        }
+        .icon{
+            width: 200px;
+            float: left;
+            height:70px;
+        }
+        .logo{
+            font-family: Arial, sans-serif;
+            font-size: 35px;
+            color: #CBA328;
+            float:left;
+            padding-left: 20px;
+            padding-top: 10px;
+        }
+        .links{
+            width: 400px;
+            float: left;
+            height: 70px;
+        }
+        ul{
+            float:left;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        ul li{
+            list-style: none;
+            margin-left: 62px;
+            margin-top: 27px;
+            font-size: 14px;
+        }
+        ul li a{
+            text-decoration: none;
+            color: #FFFFF0;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            transition:  0.4s ease-in-out;
+        }
+        ul li a:hover{
+            color: #CBA328;
+        }
+        .searchbar{
+            width: 330px;
+            float: left;
+            margin-left: 270px;
+        }
+        .srch{
+            font-family:Arial, sans-serif;
+            width: 200px;
+            height: 40px;
+            background:transparent;
+            border: 1px solid #FFFFF0;
+            margin-top: 13px;
+            color: #FFFFF0;
+            font-size: 16x;
+            float: right;
+            padding: 20px;
+            border-bottom-left-radius: 5px;
+            border-top-left-radius: 5px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div id="home" class="header">
+        <div class="navbar">
+            <div class="icon">
+                <h1 class="logo">OcArine</h1>
+            </div>
+            <div class="links">
+                <ul>
+                    <li><a href="#home" ><b>HOME</b></a></li>
+                    <li><a href="#aboutpage"><b>ABOUT</b></a></li>
+                    <li><a href="book.html"><b>BOOK</b></a></li>
+                    <li><a href="contact.html"><b>CONTACT</b></a></li>
+                    <li><a href="gallery.html"><b>GALLERY</b></a></li>
+                    <li><a href="#info"><b>INFO</b></a></li>
+                </ul>
+            </div>
+            <div class="searchbar">
+                <input class="srch" type="search" name="" placeholder=" SEARCH...">
+            </div>
+        </div>
+
+        <div class="adjust">
+            <div id="contact" class="contact">
+                <h2></h2> <br><br><br>
+                <h2>Contact us</h2>
+                <div id="error_message"></div>
+                <form action="" id="myform" onsubmit="return validate();"> 
+                    <div class="input_field"> 
+                        <input type="text" placeholder="Name" id="name">
+                    </div> 
+                    <div class="input_field"> 
+                        <input type="text" placeholder="Address" id="address"> 
+                    </div> 
+                    <div class="input_field"> 
+                    <input type="text" placeholder="Phone" id="phone">
+                    </div>
+                    <div class="input_field"> 
+                    <textarea placeholder="Message" id="message"></textarea> 
+                    </div> 
+                    <div class="btn"> 
+                    <input type="submit"> 
+                    </div> 
+                </form> 
+            </div> 
+        </div>
+
+    <script>
+        function validate() { 
+            let name = document.getElementById("name").value; 
+            let subject = document.getElementById("address").value; 
+            let phone = document.getElementById("phone").value; 
+            let message = document.getElementById("message").value; 
+            let error_message = document.getElementById("error_message");error_message.style.padding = "10px"; 
+            let errors = []; 
+            if (name.length < 5) { 
+               errors.push("Please Enter a valid Name");} 
+            if (address.length < 10) { 
+               errors.push("Please Enter a Correct Address");} 
+            if (isNaN(phone) || phone.length != 10) { 
+               errors.push("Please Enter a valid Phone Number");} 
+            if (message.length <= 1) { 
+               errors.push(
+                "Please Enter More Than 40 Characters");} 
+            if (errors.length > 0) { 
+                error_message.innerHTML = 
+                   errors.join("<br>"); 
+                return false;} 
+            else { 
+                alert( 
+                    "Form Submitted Successfully!"); 
+                return true;}} 
+    </script>
+    
+</body>
+</html>
+
+  
+  

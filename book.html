@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>OcArine</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .header {
+            width: 100%;
+            height: 100vh;
+            background: url(img4.jpg);
+            background-position: center;
+            background-size:cover;
+            background-repeat: no-repeat;
+            animation: change 15s infinite ease-in-out;
+        }
+        .navbar{
+            width:100%;
+            height: 80px;
+            margin:auto;
+            position:fixed;
+            background-color: #5c53467a;
+            z-index:10;
+        }
+        .icon{
+           width: 200px;
+           float: left;
+           height:70px;
+        }
+        .logo{
+           font-family: Arial, sans-serif;
+           font-size: 35px;
+           color: #CBA328;
+           float:left;
+           padding-left: 20px;
+           padding-top: 10px;
+        }
+        .links{
+           width: 400px;
+           float: left;
+           height: 70px;
+        }
+        ul{
+           float:left;
+           display: flex;
+           justify-content: center;
+           align-items: center;
+        }
+        ul li{
+           list-style: none;
+           margin-left: 62px;
+           margin-top: 27px;
+           font-size: 14px;
+        }
+        ul li a{
+           text-decoration: none;
+           color: #FFFFF0;
+           font-family: Arial, sans-serif;
+           font-weight: bold;
+           transition:  0.4s ease-in-out;
+        }
+        ul li a:hover{
+           color: #CBA328;
+        }
+        .searchbar{
+           width: 330px;
+           float: left;
+           margin-left: 270px;
+        }
+        .srch{
+           font-family:Arial, sans-serif;
+           width: 200px;
+           height: 40px;
+           background:transparent;
+           border: 1px solid #FFFFF0;
+           margin-top: 13px;
+           color: #FFFFF0;
+           font-size: 16x;
+           float: right;
+           padding: 20px;
+           border-bottom-left-radius: 5px;
+        border-top-left-radius: 5px;
+        }
+        .book{
+            width: 90%;
+            height: 1800%;
+            padding:4%;
+            margin-left: auto;
+            margin-right: auto;
+            background: url(Deluxe.png);
+            background-position: center;
+            background-size:cover;
+            background-repeat: no-repeat;
+            animation: change 15s infinite ease-in-out;
+        }
+        @keyframes change{
+            0%
+            {   
+                background-image: url(deluxe\ \(2\).png);
+            }
+            20%
+            {
+                background-image: url(single.png);
+            }
+            40%
+            {
+                background-image: url(vip.jpg);
+            }
+            60%
+            {
+                background-image: url(Deluxe.png);
+            }
+        }
+        .preload-images{
+            position: absolute;
+            width: 0;
+            height: 0;
+            left: -9999px;
+            top: -9999px;
+            overflow: hidden;
+        }
+        .preload-images img{
+            width: 1px;
+            height: 1px;
+        }
+        .middle{
+            width:50%;
+            margin:0 auto;
+            padding:20px;
+            border:1px solid #ccc;
+            border-radius:4px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        input[type=text], select {
+            width: 100%;
+            padding: 12px 20px;
+            margin: 8px 0;
+            display: inline-block;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        input[type=submit] {
+            width: 100%;
+            background-color: #CBA328;
+            color: white;
+            padding: 14px 20px;
+            margin: 8px 0;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        input[type=submit]:hover {
+            background-color: #45a049;
+        }
+        footer{
+            background-color: black;
+            width:100%;
+            height:70vh;
+            display:inline-block;
+            text-align:center;
+        }
+        .sm ul{
+            list-style-type: none;
+            padding:10x;
+            margin:0;
+            display:flex;
+            flex-direction:column;
+        }
+        .sm ul li{
+            margin-bottom:1px;
+        }
+        .sm ul li a{
+            color:white;
+            text-decoration:none;
+        }
+        .sm ul li a:hover{
+           text-decoration:underline;
+        }
+        .social{
+           display:flex;
+           gap:10px;
+           position:relative;
+           left:5px;
+           flex-direction:column;
+        }
+        .social a img{
+           width:60px;
+           height:60px;
+        }
+        .social p{
+           color:white;
+           margin:0;
+        }
+    </style>
+<body>
+    <div id="home" class="header">
+        <div class="navbar">
+            <div class="icon">
+                <h1 class="logo">OcArine</h1>
+            </div>
+            <div class="links">
+                <ul>
+                    <li><a href="#home" ><b>HOME</b></a></li>
+                    <li><a href="#aboutpage"><b>ABOUT</b></a></li>
+                    <li><a href="book.html"><b>BOOK</b></a></li>
+                    <li><a href="contact.html"><b>CONTACT</b></a></li>
+                    <li><a href="gallery.html"><b>GALLERY</b></a></li>
+                    <li><a href="#info"><b>INFO</b></a></li>
+                </ul>
+            </div>
+            <div class="searchbar">
+                <input class="srch" type="search" name="" placeholder=" SEARCH...">
+            </div>
+        </div>
+    </div>   
+    <h1 style="text-align:center;color:#CBA328">Book</h1>
+    <div class="book">
+        <h1 style="text-align:center;color:white"><b>Available rooms</b></h1>
+        <div class="preload-images">
+            <img src="img4.jpg" alt="Preload Image">
+            <img src="img3.png" alt="Preload Image">
+            <img src="img2.jpg" alt="Preload Image">
+            <img src="Hotel.jpg" alt="Preload Image"> 
+        </div>
+    </div>
+    <div class="middle">
+        <form action="submit.html">
+          <label for="fname">First Name</label>
+          <input type="text" id="fname" name="firstname" placeholder="Your name..">
+      
+          <label for="lname">Last Name</label>
+          <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+          <label for="date">Day</label>
+          <select id="date" name="date">
+            <option value="sunday">Sunday</option>
+            <option value="monday">Monday</option>
+            <option value="tuesday">Tuesday</option>
+            <option value="wednesday">Wednesday</option>
+            <option value="thursday">Thursday</option>
+            <option value="friday">Friday</option>
+            <option value="saturday">Saturday</option>
+          </select>
+      
+          <label for="room">Available rooms</label>
+          <select id="room" name="room">
+            <option value="deluxe">Deluxe, Master bed</option>
+            <option value="del">Deluxe, Double bed</option>
+            <option value="de">Deluxe, Single bed</option>
+            <option value="vip">VIP Longue</option>
+          </select>
+        
+          <input type="submit" value="Submit">
+        </form>
+      </div>
+    </div>
+    <div id=info class="footer">
+        <footer>
+            <div class="sm">
+                <ul>
+                    <li style="color:white;font-size: 23px;">Sitemap</li><br>
+                    <li><a href="#home">HOME</a></li><br>
+                    <li><a href="#aboutpage">ABOUT</a></li><br>
+                    <li><a href="book.html">BOOK</a></li><br>
+                    <li><a href="contact.html">CONTACT</a></li><br>
+                    <li><a href="gallery.html">GALLERY</a></li><br>
+                </ul>
+            </div>
+            <div class="social">
+                <p>Socialmedia</p>
+                <a href="https://www.facebook.com/"><img src="fb.png"></a>
+                <a href="https://www.instagram.com/?hl=en"><img src="inst.png"></a>
+            </div>
+            <hr>
+            <p style="color:white"> 2024 Copyright &copy rights claimed.</p>
+        </footer>
+    </div>
+</body>
